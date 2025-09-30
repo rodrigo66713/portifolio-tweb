@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu portifólio</title>
+</head>
+<body>
+    <header>
+        <h1>Rodrigo Ribeiro Rodrigues</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <article>
+                <h2>Este é o meu portifólio</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus accusantium obcaecati laboriosam nam minima corporis quis dolor ad deserunt aliquam incidunt porro harum veniam molestias voluptatem, itaque libero? Perspiciatis, possimus?</p>
+            </article>
+
+            <img src="https://img.myloview.com.br/posters/nerd-face-emoji-clever-emoticon-with-glasses-geek-or-student-700-192037364.jpg" alt="Foto de Rodrigo">
+        </section>
+
+        <section id="sobre">
+            <article>
+                <h2>Sobre mim</h2>
+                <p><strong>Lorem ipsum dolor sit amet</strong> consectetur adipisicing elit. Corporis sapiente neque, odio soluta praesentium nobis distinctio temporibus a accusamus <em>facere aut quasi</em> sunt dolorum natus tenetur sit non fugit et</p>
+            </article>
+        </section>
+        
+        <section id="projetos">
+            <h2>Projetos</h2>
+            
+            <div class="projetos">
+                <h3>Primeiro projeto:</h3>
+                <h4>Site de uma receita de omelete</h4>
+                <p>Escrevi, durante o meu tempo de estudos, um site de receita de omelete.</p>
+                <a href="https://github.com/rodrigo66713/site-receita.git" title="Projeto 1">Acesse o código-fonte do projeto clicando aqui</a>
+                <img src="https://i.pinimg.com/736x/94/7c/71/947c7162e93400ada7403fcc9a9c1f7e.jpg" alt="Se amar demais for crime, me prendam">
+            </div>
+            
+            <div class="projetos">
+                <h3>Segundo projeto:</h3>
+                <h4>Wireframe TWEB</h4>
+                <p>Um projeto para uma coisa muito daora que vai ser escrita no futuro</p>
+                <a href="https://github.com/rodrigo66713/wireframe-tweb.git" title="Projeto 2">Acesse o código-fonte do projeto clicando aqui</a>
+                <img src="" alt="">
+            </div>
+
+            <div class="projetos">
+                <h3>Terceiro projeto:</h3>
+                <h4>Cálculo de funções</h4>
+                <p>Um projeto privado e pessoal para o cálculo de zeros de funções baseados no TVI</p>
+                <a href="https://github.com/rodrigo66713/trabalho-calculo.git" title="Projeto 3">Acesse o código-fonte do projeto clicando aqui</a>
+                <img src="" alt="">
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <h3>Objetivos de Carreira</h3>
+            <ol>
+                <li>Ganhar dinheiro</li>
+                <li>Evoluir profissionalmente</li>
+                <li>Ser um ótimo dev</li>
+                <li>Ser feliz</li>
+            </ol>
+
+            <h3>Tecnologias</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Amor</li>
+            </ul>
+        </section>
+        
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Deseja entrar em contato com uma pessoa tão legal e divertida quanto eu? Envie o seu formulário para que agendemos uma visita.</p>
+            
+            <form action="#">
+                <fieldset>
+                    <legend>Formulário para contato</legend>
+
+                    <label for="nome-completo">Nome Completo</label>
+                    <input type="text" name="nome-completo" id="nome-completo" placeholder="Ex.: José da Silva">
+
+                    <label for="email">Nome Completo</label>
+                    <input type="email" name="emai" id="email" placeholder="josedasilva@email.com">
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Qual o motivo do seu contato?</legend>
+                    <label>
+                        <input type="radio" name="motivo-contato" value="bacana">
+                        Achei você bacana
+                    </label>
+
+                    <label>
+                        <input type="radio" name="motivo-contato" value="pix">
+                        Quero lhe ajudar com um pix
+                    </label>
+
+                    <label>
+                        <input type="radio" name="motivo-contato" value="gatinho">
+                        Achei um gatinho rs
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Comentários adicionais</legend>
+                    <label for="mensagem">Escreva uma cartinha bacana para mim ler rs.</label>
+                    <textarea name="mensagem" id="mensagem" placeholder="Cartinha bacana..." cols="60" rows="5" maxlength="300"></textarea>
+
+                    <input type="submit" onclick="alert('Formulario enviado com sucesso!')" value="enviar">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Rodrigo Ribeiro Rodrigues</strong></p>
+        <p>Sistemas de Informação, 1° Semestre</p>
+    </footer>
+</body>
+</html>
